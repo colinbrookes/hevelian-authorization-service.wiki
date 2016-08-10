@@ -1,6 +1,6 @@
 Welcome to the hevelian-identity-server wiki!
 # Developer notes
-## Logging
+## Logging **(to be reviewed)**
 To enable logging add the @Log4j2 annotation to the class. Access the log instance using the 'log' variable.
 Logging should be used in service/web layers. It is not advisable to use logging on entity layer. Log messages should end with the dot.
 ### Log levels
